@@ -320,3 +320,6 @@ body.au{
 @media(prefers-reduced-motion:reduce){
   .au *, .au *::before, .au *::after{scroll-behavior:auto!important;transition:none!important}
 }
+body {
+    outline: 8px solid red !important;
+}
