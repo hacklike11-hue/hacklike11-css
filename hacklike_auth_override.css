@@ -1,0 +1,343 @@
+/* =========================================================
+   HACKLIKE11 - AUTH PAGE UI OVERRIDE
+   Chỉ thay đổi giao diện, không can thiệp chức năng biểu mẫu.
+   Nạp file này SAU auth_desk.css
+   ========================================================= */
+
+:root {
+  --hl-navy: #10213d;
+  --hl-blue: #1769e8;
+  --hl-blue-dark: #1054c5;
+  --hl-gold: #e6b94f;
+  --hl-text: #17243a;
+  --hl-muted: #718096;
+  --hl-border: #e3eaf3;
+  --hl-surface: #ffffff;
+}
+
+html, body.desk-page {
+  min-height: 100%;
+}
+
+body.desk-page {
+  margin: 0;
+  color: var(--hl-text);
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  background:
+    radial-gradient(ellipse at 12% 12%, rgba(23,105,232,.10), transparent 34%),
+    radial-gradient(ellipse at 88% 86%, rgba(230,185,79,.12), transparent 30%),
+    #f3f6fb !important;
+}
+
+.desk-shell {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 42px 20px !important;
+  box-sizing: border-box;
+}
+
+.desk-main {
+  width: 100%;
+  max-width: 510px !important;
+  margin: 0 auto;
+}
+
+.desk-brand {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 22px !important;
+  text-decoration: none;
+}
+
+.desk-brand img {
+  display: block;
+  width: auto;
+  max-width: 150px;
+  height: auto;
+  max-height: 82px;
+  object-fit: contain;
+}
+
+.desk-card {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 34px 36px 30px !important;
+  border: 1px solid rgba(220,229,241,.95) !important;
+  border-radius: 22px !important;
+  background: rgba(255,255,255,.97) !important;
+  box-shadow: 0 22px 65px rgba(20,42,77,.10), 0 3px 12px rgba(20,42,77,.04) !important;
+}
+
+.desk-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: linear-gradient(90deg, var(--hl-blue), #58a4ff 55%, var(--hl-gold));
+}
+
+.desk-tabs {
+  display: flex;
+  gap: 8px;
+  padding: 5px !important;
+  margin: 0 0 25px !important;
+  border-radius: 12px;
+  background: #f0f4fa !important;
+}
+
+.desk-tab {
+  flex: 1;
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0 !important;
+  border-radius: 9px !important;
+  color: #64748b !important;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: .2s ease;
+}
+
+.desk-tab.is-active {
+  color: #fff !important;
+  background: linear-gradient(135deg, var(--hl-blue), var(--hl-blue-dark)) !important;
+  box-shadow: 0 5px 14px rgba(23,105,232,.22);
+}
+
+.desk-field {
+  margin: 0 0 18px !important;
+}
+
+.desk-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px !important;
+}
+
+.desk-label {
+  color: var(--hl-navy) !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+}
+
+.desk-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: 20px;
+  color: #946a13 !important;
+  background: #fff6dc !important;
+  font-size: 10px !important;
+  font-weight: 700;
+}
+
+.desk-input {
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-sizing: border-box;
+  padding: 0 14px !important;
+  border: 1px solid var(--hl-border) !important;
+  border-radius: 12px !important;
+  background: #fbfcfe !important;
+  transition: border-color .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.desk-input:focus-within {
+  border-color: var(--hl-blue) !important;
+  background: #fff !important;
+  box-shadow: 0 0 0 4px rgba(23,105,232,.10) !important;
+}
+
+.desk-input input,
+.desk-input select {
+  min-width: 0;
+  width: 100%;
+  height: 50px;
+  border: 0 !important;
+  outline: 0 !important;
+  color: var(--hl-text) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  font: inherit;
+  font-size: 14px !important;
+}
+
+.desk-input input::placeholder {
+  color: #a0adbd !important;
+}
+
+.desk-input__icon {
+  flex: 0 0 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #8092aa !important;
+}
+
+.desk-input__icon svg {
+  width: 19px;
+  height: 19px;
+}
+
+.desk-input__at {
+  color: #8291a6;
+  font-weight: 700;
+}
+
+.desk-input__domain {
+  max-width: 48%;
+  color: #52647c !important;
+}
+
+.desk-eye {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 0 !important;
+  border-radius: 8px;
+  color: #7b8ba1 !important;
+  background: transparent !important;
+  cursor: pointer;
+}
+
+.desk-eye:hover {
+  color: var(--hl-blue) !important;
+  background: #edf4ff !important;
+}
+
+.desk-rules,
+.desk-label-note {
+  color: var(--hl-muted) !important;
+  font-size: 11px !important;
+  line-height: 1.7;
+}
+
+.desk-rules {
+  margin: 8px 2px 0 !important;
+}
+
+.desk-rules [data-rule].is-valid,
+.desk-rules [data-rule].valid {
+  color: #15945b !important;
+}
+
+.desk-label-note--inline {
+  margin-left: 6px;
+}
+
+.desk-foot {
+  margin-top: 22px !important;
+  padding-top: 18px;
+  border-top: 1px solid #edf1f6;
+  color: #718096 !important;
+  text-align: center;
+  font-size: 13px;
+}
+
+.desk-foot a {
+  color: var(--hl-blue) !important;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.desk-foot a:hover {
+  color: var(--hl-blue-dark) !important;
+  text-decoration: underline;
+}
+
+/* Nút gửi form: bao phủ các kiểu nút thường gặp trong form hiện tại */
+.desk-card form button[type="submit"],
+.desk-card form input[type="submit"],
+.desk-card form .desk-submit,
+.desk-card form .btn-primary {
+  width: 100%;
+  min-height: 52px;
+  border: 0 !important;
+  border-radius: 12px !important;
+  color: #fff !important;
+  background: linear-gradient(135deg, var(--hl-blue), var(--hl-blue-dark)) !important;
+  box-shadow: 0 8px 18px rgba(23,105,232,.22) !important;
+  font-size: 15px !important;
+  font-weight: 800 !important;
+  letter-spacing: .2px;
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.desk-card form button[type="submit"]:hover,
+.desk-card form input[type="submit"]:hover,
+.desk-card form .desk-submit:hover,
+.desk-card form .btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 11px 22px rgba(23,105,232,.28) !important;
+}
+
+.desk-card form button:disabled,
+.desk-card form input:disabled {
+  opacity: .65;
+  cursor: not-allowed;
+}
+
+/* Giữ các popup/thông báo và thành phần phụ dễ đọc */
+.desk-card a,
+.desk-card button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.desk-card input:focus,
+.desk-card select:focus {
+  outline: none;
+}
+
+@media (max-width: 600px) {
+  .desk-shell {
+    align-items: flex-start;
+    padding: 24px 14px !important;
+  }
+
+  .desk-main {
+    max-width: 460px !important;
+  }
+
+  .desk-brand {
+    margin-bottom: 16px !important;
+  }
+
+  .desk-brand img {
+    max-height: 66px;
+  }
+
+  .desk-card {
+    padding: 27px 20px 24px !important;
+    border-radius: 18px !important;
+  }
+
+  .desk-tabs {
+    margin-bottom: 21px !important;
+  }
+
+  .desk-input {
+    min-height: 50px;
+  }
+}
+
+@media (max-width: 360px) {
+  .desk-card {
+    padding-right: 15px !important;
+    padding-left: 15px !important;
+  }
+}
